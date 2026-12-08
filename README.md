@@ -10,3 +10,7 @@ Los requerimientos son bastante comunes para este tipo de aplicaciones:
 * missingno
 
 Los datos de entrada nos fueron proporcionados y se encuentran en el fichero aug_train.csv
+El origen del problema propuesto se puede encontrar en Kaggle: https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists/data?select=aug_train.csv
+
+## Descripción del Conjunto de Datos
+Dataset de HR Analytics sobre cambio de empleo de científicos de datos. Contiene información demográfica, educativa y de experiencia laboral de candidatos que han participado en cursos de formación, con el objetivo de predecir si un candidato buscará un cambio de trabajo o no.
